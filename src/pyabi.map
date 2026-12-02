@@ -1,0 +1,7 @@
+PYABI_1.0 {
+    global:
+        pyabi_*;
+        version;
+    local:
+        *;
+};
